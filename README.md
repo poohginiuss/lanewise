@@ -352,3 +352,5 @@ toggle demonstrates it.
   runtime default makes the server and browser disagree and breaks hydration.
 - Use `cn()` (clsx + tailwind-merge) so consumer `className` props override
   internal styles predictably.
+
+  (example init for DA)
